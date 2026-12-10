@@ -1,0 +1,104 @@
+/* General reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page styling */
+body {
+  color: white;
+  background-color: #000;
+  font-family: sans-serif;
+}
+
+/* Center calculator */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+/* Calculator container */
+#calculator {
+  width: 100%;
+  max-width: 400px;
+  padding: 16px;
+  border-radius: 24px;
+  background-color: hsl(0, 0%, 10%);
+}
+
+/* Calculator display */
+#display {
+  width: 100%;
+  min-width: 0;
+  padding: 20px;
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+
+  color: white;
+  background-color: hsl(0, 0%, 20%);
+
+  font-size: clamp(2rem, 8vw, 3.5rem);
+  text-align: right;
+}
+
+/* Button grid */
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* General button styling */
+.key {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  border: none;
+  border-radius: 50%;
+
+  color: white;
+  background-color: hsl(0, 0%, 30%);
+
+  font-size: clamp(1.2rem, 5vw, 2.2rem);
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.key:hover {
+  background-color: hsl(0, 0%, 40%);
+}
+
+/* Utility buttons */
+.utility {
+  background-color: hsl(0, 0%, 20%);
+}
+
+.utility:hover {
+  background-color: hsl(0, 0%, 35%);
+}
+
+/* Operation buttons */
+.operation {
+  background-color: hsl(25, 100%, 45%);
+}
+
+.operation:hover {
+  background-color: hsl(25, 100%, 55%);
+}
+
+/* Equals button */
+.equals {
+  background-color: hsl(140, 60%, 40%);
+}
+
+.equals:hover {
+  background-color: hsl(140, 60%, 50%);
+}

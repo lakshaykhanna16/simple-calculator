@@ -1,35 +1,55 @@
 # Simple Calculator
 
-A clean, responsive browser-based calculator built with HTML, CSS, and JavaScript.
+A clean, responsive browser-based calculator built using HTML, CSS, and JavaScript.
 
 ## Features
 
 - Basic arithmetic operations: addition, subtraction, multiplication, and division
-- Clear, delete, percentage, and sign-change controls
-- Responsive calculator layout for desktop and mobile screens
-- Accessible display and button controls
+- Percentage calculation and positive/negative sign toggle
+- Clear (AC) and delete (DEL) controls
+- Keyboard support for numbers and mathematical operators
+- Responsive layout for desktop and mobile screens
+- Mathematical expression evaluation using [Math.js](https://mathjs.org/)
 
 ## Getting Started
 
 No installation or build tools are required.
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/lakshaykhanna16/simple-calculator.git
    ```
-2. Open `index.html` in your preferred web browser.
+
+2. Open the project folder.
+3. Open `index.html` in your preferred web browser.
+
+## Keyboard Shortcuts
+
+| Key | Action |
+|---|---|
+| `0–9` | Enter numbers |
+| `+ - * /` | Mathematical operations |
+| `.` | Decimal point |
+| `Enter` or `=` | Calculate |
+| `Backspace` | Delete last character |
+| `Escape` | Clear display |
+| `%` | Percentage |
+| `N` | Toggle positive/negative sign |
 
 ## Project Structure
 
-- `index.html` - Calculator markup and controls
-- `style.css` - Layout, styling, and responsive design
-- `script.js` - Calculator behavior
+```text
+simple-calculator/
+├── index.html
+├── style.css
+└── script.js
+```
 
-## Usage
-
-Enter numbers and select an arithmetic operation using the calculator buttons. Use `AC` to clear the display, `DEL` to remove the last entry, `%` for percentage, and `±` to change the current value's sign.
+- `index.html` – Calculator structure and buttons
+- `style.css` – Styling and responsive layout
+- `script.js` – Calculator functionality and keyboard interactions
 
 ## Author
 
-Lakshay Khanna ([@lakshaykhanna16](https://github.com/lakshaykhanna16))
-
+Lakshay Khanna — [@lakshaykhanna16](https://github.com/lakshaykhanna16)

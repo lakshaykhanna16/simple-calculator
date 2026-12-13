@@ -102,3 +102,35 @@ main {
 .equals:hover {
   background-color: hsl(140, 60%, 50%);
 }
+
+
+/* Tablet */
+@media (max-width: 600px) {
+    #calculator {
+        max-width: 350px;
+    }
+
+    #keys {
+        gap: 8px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 380px) {
+    main {
+        padding: 8px;
+    }
+
+    #calculator {
+        padding: 12px;
+    }
+
+    #display {
+        padding: 12px;
+        font-size: 2rem;
+    }
+
+    .key {
+        font-size: 1.2rem;
+    }
+}
